@@ -27,7 +27,7 @@ Keys in the camera window:
 Built and tested on macOS with a webcam. It should also run on Windows and Linux.
 
 1. **Install Python 3.9 to 3.12.** MediaPipe 0.10.21 doesn't support Python 3.13 yet.
-2. **Download the code:**
+2. **Download the code:** grab the zip from the [latest release](https://github.com/vishaljjohn/AnkiFaceControl/releases/latest), unzip it, and open a terminal in the `AnkiFaceControl` folder. Or clone it:
    ```bash
    git clone https://github.com/vishaljjohn/AnkiFaceControl.git
    cd AnkiFaceControl
